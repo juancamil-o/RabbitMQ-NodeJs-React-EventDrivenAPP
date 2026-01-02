@@ -2,14 +2,10 @@
 
 This is a technical proof of concept demonstrating an Event-Driven Architecture using **Node.js**, **React**, and **RabbitMQ**.
 
-## 🚀 Getting Started
-
-The easiest way to run the project is using Docker Compose.
-
 ### Prerequisites
 
-- [Docker](https://www.docker.com/get-started) installed on your machine.
-- [Docker Compose](https://docs.docker.com/compose/install/) (usually included with Docker Desktop).
+- [Docker](https://www.docker.com/get-started) 
+- [Docker Compose](https://docs.docker.com/compose/install/)
 
 ### How to Run
 
@@ -24,11 +20,9 @@ The easiest way to run the project is using Docker Compose.
 
 ### Accessing the Application
 
--   **Frontend**: Open [http://localhost:5173](http://localhost:5173) in your browser.
--   **Backend API**: Running on `http://localhost:3000`.
--   **RabbitMQ Management**: Open [http://localhost:15672](http://localhost:15672) (User: `guest`, Password: `guest`) to inspect queues and exchanges.
+-   **Frontend**: Open [http://localhost:5173](http://localhost:5173) in your browser..
 
-## 🏗 Architecture
+## Architecture
 
 The system follows a **Ports and Adapters (Hexagonal)** architecture:
 
